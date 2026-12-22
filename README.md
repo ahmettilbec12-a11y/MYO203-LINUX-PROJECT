@@ -4,7 +4,7 @@ Ahmet Taha Tilbeç
 2520171023
 
 ## Sertifikalar 
-1. [Versiyon Kontrolleri: Git ve GitHub](https://www.btkakademi.gov.tr/portal/certificate/validate?certificateId=979c9d8c-371e-412f-88fa-79c9ad1a04d9)
+1. [Versiyon Kontrolleri: Git ve GitHub](https://www.btkakademi.gov.tr/portal/certificate/validate?certificateId=c163ca73-4636-4cf7-9275-292783381043)
 2. [Kali Linux](https://www.btkakademi.gov.tr/portal/certificate/validate?certificateId=979c9d8c-371e-412f-88fa-79c9ad1a04d9)
  
 ## Terminal Kaydı
